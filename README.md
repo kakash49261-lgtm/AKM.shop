@@ -6,7 +6,7 @@
 
 ## 📑 Assignment Requirement Checklist (Phases 1–13)
 
-| Phase | Description | Completion Status |
+| Tasks | Description | Completion Status |
 | :---: | :--- | :---: |
 | **1** | Technology Stack & Initial Auth XML Layouts | ✅ **Completed** |
 | **2** | Firebase Backend Infrastructure (Auth, Firestore, Storage, Rules) | ✅ **Completed** |
