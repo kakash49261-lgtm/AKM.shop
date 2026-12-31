@@ -4,7 +4,7 @@
 
 ---
 
-## 📑 Assignment Requirement Checklist (Phases 1–13)
+## 📑 Assignment Requirement Checklist (Tasks 1–13)
 
 | Tasks | Description | Completion Status |
 | :---: | :--- | :---: |
